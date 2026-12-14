@@ -32,7 +32,7 @@ def train(rows: list[dict]) -> dict:
     }
 
 
-def predict(artifact: dict, text: str) -> dict[str, float]:
+def token_counts(artifact: dict, text: str) -> Counter:
     if not isinstance(text, str) or not text.strip():
         raise ValueError("Enter a support message to classify.")
     if len(text) > 2000:
@@ -42,13 +42,17 @@ def predict(artifact: dict, text: str) -> dict[str, float]:
     tokens = Counter(word for word in WORDS.findall(text.lower()) if word in vocabulary)
     if not tokens:
         raise ValueError("No words from the training set were recognized. Try a more descriptive message.")
+    return tokens
 
+
+def predict(artifact: dict, text: str) -> dict[str, float]:
+    tokens = token_counts(artifact, text)
     documents = artifact["documents"]
     total_documents = sum(documents.values())
     log_scores = {}
     for label in LABELS:
         word_counts = artifact["counts"][label]
-        denominator = sum(word_counts.values()) + len(vocabulary)
+        denominator = sum(word_counts.values()) + len(artifact["vocabulary"])
         log_likelihood = sum(
             count * math.log((word_counts.get(word, 0) + 1) / denominator)
             for word, count in tokens.items()

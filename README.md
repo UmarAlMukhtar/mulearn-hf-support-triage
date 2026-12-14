@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: indigo
 sdk: gradio
 sdk_version: 6.33.0
-python_version: "3.11"
+python_version: "3.12"
 app_file: app.py
 license: mit
 short_description: Classify fictional English support messages.
@@ -21,7 +21,7 @@ This μLearn Production project trains a multinomial Naive Bayes model to sugges
 
 The model learns token frequencies from 96 synthetic training messages. Evaluation uses 32 separate, authored test messages. See [dataset provenance](DATA.md), [evaluation metrics and confusion matrix](artifacts/metrics.json), and [individual test predictions](artifacts/predictions.json). The model correctly classified 20 of 32 messages (62.5% accuracy), with a macro F1 of 0.626 and 12 misclassifications. This small synthetic test does not establish performance on real support messages.
 
-The app loads the [saved model](artifacts/model.json) at startup. Empty messages, messages longer than 2,000 characters, and messages without any known words receive a validation message.
+The app loads the [saved model](artifacts/model.json) at startup and evaluates its scores with PyTorch. The classifier is small enough to run on a CPU. This Space uses Hugging Face ZeroGPU, so hosted inference can involve a queue or usage quota. Empty messages, messages longer than 2,000 characters, and messages without any known words receive a validation message.
 
 ## Reproduce
 
@@ -32,13 +32,13 @@ python3 train.py
 python3 -m unittest discover -s tests -v
 ```
 
-To run the optional interface locally in a Python environment with Gradio available:
+To run the optional interface locally, use a Python environment with the packages listed in [requirements.txt](requirements.txt) available. Select the CPU for local inference:
 
 ```sh
-python3 app.py
+TRIAGE_DEVICE=cpu python3 app.py
 ```
 
-The dependency version for the interface is pinned in [requirements.txt](requirements.txt). The same app is designed for [Hugging Face Spaces](https://huggingface.co/docs/hub/spaces-sdks-gradio).
+Gradio and PyTorch versions are pinned for reproducibility. See the [Hugging Face ZeroGPU documentation](https://huggingface.co/docs/hub/spaces-zerogpu) for hosted runtime details.
 
 ## Limitations
 

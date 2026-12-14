@@ -12,3 +12,7 @@ An independent calculation rebuilt token counts and the 493-word vocabulary from
 | `artifacts/predictions.json` | 12,229 | `f7eb36785196891612f341e3f608405de7c653596a88bd29d3bea0c281a6e7da` |
 
 All Python files compiled. The app maps the four model categories to readable labels, sends invalid input feedback through a separate view, and loads the saved model at startup. The app was checked statically in this run because Gradio was unavailable locally. Hosted inference requires its own check. These results apply to the synthetic holdout and do not establish accuracy on real support messages.
+
+## Tensor inference
+
+All six tests passed in an existing Python environment with PyTorch 2.9.1+cpu. CPU inference with 64-bit tensors reproduced every held-out classification and all 128 saved scores, with a maximum absolute difference of `3.56e-15`. Empty, non-text, oversized, and entirely unknown inputs produced the same validation messages as the standard library model. Training still ran with the standard library and reproduced the four hashes above. Hosted CUDA execution was outside this local check.

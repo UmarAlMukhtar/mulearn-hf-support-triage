@@ -1,17 +1,20 @@
 """Gradio demo for the trained support message classifier."""
 
 import json
+import os
 from pathlib import Path
 
+import spaces
 import gradio as gr
 
-from model import predict
+from tensor_model import TensorTriage
 
 MODEL = json.loads(
     (Path(__file__).resolve().parent / "artifacts" / "model.json").read_text(
         encoding="utf-8"
     )
 )
+TRIAGE = TensorTriage(MODEL, device=os.environ.get("TRIAGE_DEVICE", "cuda"))
 LABELS = {
     "bug_report": "Bug report",
     "feature_request": "Feature request",
@@ -20,9 +23,10 @@ LABELS = {
 }
 
 
+@spaces.GPU(duration=5)
 def classify(message: str) -> tuple[dict[str, float], str]:
     try:
-        scores = predict(MODEL, message)
+        scores = TRIAGE.predict(message)
     except ValueError as error:
         return {}, str(error)
 

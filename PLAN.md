@@ -21,3 +21,7 @@ The interface uses a concise title, labeled multiline input, Classify button, fo
 ## Review focus
 
 No training/test overlap or test-fitted vocabulary. Reject whitespace, all-unknown text and more than 2000 characters. Probabilities must be finite and sum to one; label scores must agree after JSON serialization. Report synthetic holdout limits and no real-world validity claim. Do not download locally or accidentally include unrelated files or credentials.
+
+## Hosting adjustment
+
+Ruling: use genuine tensor scoring on the free ZeroGPU runtime, retaining the same trained Naive Bayes counts and standard-library reference. The new-Space form disabled CPU Basic, and its settings rejected a free CPU downgrade without PRO. No subscription or paid hardware is authorized. This tiny model does not need GPU acceleration; the tensor adapter meets the available hosting runtime and incurs queue/quota limits. Verify tensor scores against every reference holdout score on an existing local CPU-only PyTorch environment, then verify actual hosted GPU inference before submission. No local installation is permitted.
