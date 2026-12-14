@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.625,
+  "confusion_matrix": {
+    "bug_report": {
+      "bug_report": 5,
+      "feature_request": 0,
+      "praise": 1,
+      "usage_question": 2
+    },
+    "feature_request": {
+      "bug_report": 1,
+      "feature_request": 5,
+      "praise": 2,
+      "usage_question": 0
+    },
+    "praise": {
+      "bug_report": 1,
+      "feature_request": 1,
+      "praise": 5,
+      "usage_question": 1
+    },
+    "usage_question": {
+      "bug_report": 1,
+      "feature_request": 1,
+      "praise": 1,
+      "usage_question": 5
+    }
+  },
+  "correct": 20,
+  "dataset_sha256": "900c73fb3b647da4cc643a0e8f573f53beff03ef4637f31998e4a5bcec435e90",
+  "macro_f1": 0.6262254901960784,
+  "model_sha256": "df6ec0f84550102c50ddb059ae258f74443c1434acc6f17018694408b216746f",
+  "per_class_f1": {
+    "bug_report": 0.625,
+    "feature_request": 0.6666666666666666,
+    "praise": 0.5882352941176471,
+    "usage_question": 0.625
+  },
+  "split_counts": {
+    "test": {
+      "bug_report": 8,
+      "feature_request": 8,
+      "praise": 8,
+      "usage_question": 8
+    },
+    "train": {
+      "bug_report": 24,
+      "feature_request": 24,
+      "praise": 24,
+      "usage_question": 24
+    }
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "expected": "bug_report",
+    "id": "bug_report-25",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.8174662442473194,
+      "feature_request": 0.0011946342223598451,
+      "praise": 0.13474534478581823,
+      "usage_question": 0.0465937767445025
+    },
+    "text": "I picked French during onboarding but the welcome screen is still in English."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-26",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.7905091704124572,
+      "feature_request": 0.00015375184692301573,
+      "praise": 0.12619059293232565,
+      "usage_question": 0.08314648480829427
+    },
+    "text": "The total in the cart changes when I reload even though I haven't added anything."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-27",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.03980601472013017,
+      "feature_request": 0.03902048514440936,
+      "praise": 0.9150214184038874,
+      "usage_question": 0.006152081731573073
+    },
+    "text": "The shortcut used to work. Now hitting it just highlights the address bar."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-28",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.07130225671536436,
+      "feature_request": 0.09761232305769343,
+      "praise": 0.1803483528298579,
+      "usage_question": 0.6507370673970843
+    },
+    "text": "Well, that's new. I open a shared link and get signed out immediately."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-29",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.3203266832166231,
+      "feature_request": 0.19439090828277658,
+      "praise": 0.31185234211595264,
+      "usage_question": 0.17343006638464759
+    },
+    "text": "The completed badge briefly appears and then goes away again."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-30",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.4806253057670935,
+      "feature_request": 0.0157046891326768,
+      "praise": 0.46033919339393786,
+      "usage_question": 0.04333081170629178
+    },
+    "text": "I love the calendar, but switching to November blanks out all the entries."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-31",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.006860176678208976,
+      "feature_request": 0.12005823668735519,
+      "praise": 0.10970085389452675,
+      "usage_question": 0.763380732739909
+    },
+    "text": "An empty name is accepted and then the record can never be edited again."
+  },
+  {
+    "expected": "bug_report",
+    "id": "bug_report-32",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.9028404420057976,
+      "feature_request": 0.0052775957267505134,
+      "praise": 0.0330706272789048,
+      "usage_question": 0.05881133498854709
+    },
+    "text": "Is anyone else seeing thumbnails turn green after leaving the tab open overnight?"
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-25",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.008757879611030594,
+      "feature_request": 0.7833126869638379,
+      "praise": 0.19936567387944945,
+      "usage_question": 0.008563759545681962
+    },
+    "text": "Even just a dot next to stale records would make this list easier to scan."
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-26",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.0628483623420142,
+      "feature_request": 0.3771063340738528,
+      "praise": 0.5309053659735443,
+      "usage_question": 0.029139937610588716
+    },
+    "text": "Sometimes our editors work past midnight. Let each of them pick a daily cutoff."
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-27",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.8127601039628319,
+      "feature_request": 0.04110385684020807,
+      "praise": 0.0696257981312686,
+      "usage_question": 0.07651024106569139
+    },
+    "text": "What about a single digest for all the workspaces instead of one per workspace?"
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-28",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.3439780992373248,
+      "feature_request": 0.042920916345674576,
+      "praise": 0.41689462481319717,
+      "usage_question": 0.19620635960380353
+    },
+    "text": "The restore screen is good already. I wish it could show a comparison first."
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-29",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.012143852456569484,
+      "feature_request": 0.9570896866925064,
+      "praise": 0.007638808612886892,
+      "usage_question": 0.023127652238037266
+    },
+    "text": "I'd rather swipe a notification away than have to open it each time."
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-30",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.009595040083921093,
+      "feature_request": 0.47915131011274675,
+      "praise": 0.04879389193196264,
+      "usage_question": 0.4624597578713694
+    },
+    "text": "Could attachments come with a note field so we can describe why they are there?"
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-31",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.0005589663457231185,
+      "feature_request": 0.9911885745252738,
+      "praise": 0.0077966383596087515,
+      "usage_question": 0.0004558207693943067
+    },
+    "text": "Our team can't redistribute a whole board for one small change. A feed for individual cards would help."
+  },
+  {
+    "expected": "feature_request",
+    "id": "feature_request-32",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.0015919163519264334,
+      "feature_request": 0.9867434034824687,
+      "praise": 0.0005849200849323773,
+      "usage_question": 0.011079760080672449
+    },
+    "text": "I'd use the gallery for handoffs if there were a way to bundle assets as a zip."
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-25",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.009169720471860422,
+      "feature_request": 0.00013052563237653158,
+      "praise": 0.08984649092005707,
+      "usage_question": 0.900853262975706
+    },
+    "text": "I put a comment in the wrong place. Can I delete it myself or do I need an admin?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-26",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.007835112008310408,
+      "feature_request": 0.624415488051032,
+      "praise": 0.040554464783833725,
+      "usage_question": 0.3271949351568239
+    },
+    "text": "Do you have a rule of thumb for when to split a long thread?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-27",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.003525974130915278,
+      "feature_request": 0.025889378307401383,
+      "praise": 0.6873443608125054,
+      "usage_question": 0.2832402867491779
+    },
+    "text": "I'm getting ready to leave the team and want to take my bookmarks. Where are they kept?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-28",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.5938467584708905,
+      "feature_request": 0.024870722997940332,
+      "praise": 0.3114176825934618,
+      "usage_question": 0.06986483593770737
+    },
+    "text": "The new labels seem useful. Is there a place to see all the labels in one list?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-29",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.02602814567712712,
+      "feature_request": 0.009145554136840815,
+      "praise": 0.05316089569057801,
+      "usage_question": 0.9116654044954542
+    },
+    "text": "How many levels deep can I put folders inside one another?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-30",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.05694002410279571,
+      "feature_request": 0.04745205353392106,
+      "praise": 0.32066350613168343,
+      "usage_question": 0.5749444162315999
+    },
+    "text": "I just started a trial. Will I be told before it runs out?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-31",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.06944262354930805,
+      "feature_request": 0.2670168599859262,
+      "praise": 0.12832091766850104,
+      "usage_question": 0.5352195987962647
+    },
+    "text": "Does a keyboard shortcut exist for collapsing long replies?"
+  },
+  {
+    "expected": "usage_question",
+    "id": "usage_question-32",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.23612431903104403,
+      "feature_request": 0.12061773179527531,
+      "praise": 0.11861652964109604,
+      "usage_question": 0.5246414195325847
+    },
+    "text": "What should I set the timezone to if most teammates travel every week?"
+  },
+  {
+    "expected": "praise",
+    "id": "praise-25",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.3063552930840197,
+      "feature_request": 0.09767749303886353,
+      "praise": 0.5108049713200414,
+      "usage_question": 0.08516224255707537
+    },
+    "text": "Whoever wrote the little explanations under the toggles got them exactly right."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-26",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.05221152380003704,
+      "feature_request": 0.05556664566206526,
+      "praise": 0.8862454207710301,
+      "usage_question": 0.005976409766867575
+    },
+    "text": "It took me a minute to find the activity panel, and now I use it every day."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-27",
+    "predicted": "bug_report",
+    "scores": {
+      "bug_report": 0.37682027435943494,
+      "feature_request": 0.14273628264929794,
+      "praise": 0.14906972312995956,
+      "usage_question": 0.3313737198613075
+    },
+    "text": "We moved a messy collection over yesterday. The import handled everything cleanly."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-28",
+    "predicted": "feature_request",
+    "scores": {
+      "bug_report": 0.05131815187230756,
+      "feature_request": 0.4650816559499942,
+      "praise": 0.20877556193238167,
+      "usage_question": 0.2748246302453166
+    },
+    "text": "Being able to check things from a slow connection makes a real difference to me."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-29",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.18568435900291658,
+      "feature_request": 0.10637635970043013,
+      "praise": 0.7047846941126183,
+      "usage_question": 0.0031545871840348645
+    },
+    "text": "The list used to be a struggle on a touch screen. It feels natural after the update."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-30",
+    "predicted": "usage_question",
+    "scores": {
+      "bug_report": 0.08306971013913686,
+      "feature_request": 0.14503511905877972,
+      "praise": 0.03427172850980312,
+      "usage_question": 0.7376234422922804
+    },
+    "text": "I didn't realize how useful the summary would be until I had to catch up after a week away."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-31",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.04747545417681596,
+      "feature_request": 0.04850310736527917,
+      "praise": 0.8776501716454802,
+      "usage_question": 0.02637126681242467
+    },
+    "text": "I had a question about renewals and the support team sorted it out on the first try."
+  },
+  {
+    "expected": "praise",
+    "id": "praise-32",
+    "predicted": "praise",
+    "scores": {
+      "bug_report": 0.18692320390314962,
+      "feature_request": 0.010750116195789685,
+      "praise": 0.4824616526394327,
+      "usage_question": 0.31986502726162813
+    },
+    "text": "The new spacing means I can read the whole schedule without zooming in."
+  }
+]
